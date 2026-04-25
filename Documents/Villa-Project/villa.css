@@ -1,0 +1,116 @@
+.custom-link{
+    color: brown;
+    font-size: 20px;
+    font-style: arial;
+    padding: 20px;
+    margin: 25px;
+}
+.carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;   /* makes them circles */
+  background-color: #fff;
+  opacity: 0.5;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+  background-color: red; /* active dot color */
+}
+.carousel-caption {
+  left: 20%;        /* move to left */
+  right: auto;     /* remove right constraint */
+  bottom: 30%;     /* vertical position */
+  text-align: left;
+}
+.icon-clean {
+  background: #dc3545;
+  color: white;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.image-box {
+  position: relative;
+  display: inline-block;
+}
+
+.image-box img {
+  width: 100%;
+  display: block;
+}
+
+.icon-overlay {
+  position: absolute;
+  bottom: -23px;
+  left: -23px;
+  
+  background: #dc3545;
+  color: white;
+  width: 80px;
+  height: 80px;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  border-radius: 50%;
+  font-size: 30px;
+}
+.hero {
+  position: relative;
+  width: 100%;
+margin-bottom: 120px;
+}
+.bg-img {
+  width: 100%;
+  display: block;
+ 
+}
+.video-bottom {
+  position: absolute;
+  bottom: -90px;   /* push slightly outside (optional) */
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 80%;
+  max-width: 900px;
+
+  border-radius: 20px;
+  overflow: hidden; 
+
+}
+.hero-text {
+  position: absolute;
+  top: 10%;        /* move vertically */
+  left: 50%;
+  transform: translateX(-50%);
+  
+  text-align: center;
+  z-index: 2;      /* ensures it stays above image */
+}
+.card-box {
+  background: #f8d7da;   /* light red */
+  padding: 25px;         /* 🔥 spacing only inside card */
+  border-radius: 10px;
+}
+.page-link {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background-color: black;
+  color: white;
+}
+.icon-disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+
